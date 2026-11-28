@@ -469,63 +469,6 @@
     </div>
 </div>
 
-          <div class="screen-card reveal delay-one">
-            <div class="mini-phone">
-              <div class="mini-screen player-screen">
-
-                <div class="statusbar">9:41</div>
-
-                <div class="player-art">♫</div>
-
-                <small>NOW PLAYING</small>
-
-                <h4>
-                  Would You Fall in Love with Me Again
-                </h4>
-
-                <span class="artist">
-                  AuralArc Demo Artist
-                </span>
-
-                <div class="progress"></div>
-
-                <div class="controls">
-                  ↶ &nbsp; ◀ &nbsp;
-                  <b>▶</b>
-                  &nbsp; ▶ &nbsp; ↷
-                </div>
-
-              </div>
-            </div>
-
-            <h3>Now Playing</h3>
-            <p>Controls where you expect them.</p>
-          </div>
-
-          <div class="screen-card reveal delay-two">
-            <div class="mini-phone">
-              <div class="mini-screen lyrics-screen">
-
-                <div class="statusbar">9:41</div>
-
-                <small>LYRICS</small>
-
-                <span>Somewhere beyond the silence</span>
-
-                <strong>the melody keeps going</strong>
-
-                <span>and every line comes back</span>
-
-                <b>right where it belongs.</b>
-
-              </div>
-            </div>
-
-            <h3>Lyrics</h3>
-            <p>Stay in sync with the song.</p>
-          </div>
-
-        </div>
       </div>
     </section>
 
@@ -830,7 +773,12 @@
 
       <div>
         <a class="brand" href="#top">
-          <span class="brand-mark">A</span>
+           <img
+              class="brand-logo"
+              src="assets/favicon.svg"
+              alt=""
+              aria-hidden="true"
+          >
           <span>AuralArc</span>
         </a>
 
@@ -1307,53 +1255,5 @@
 </div>
     </div>
 </div>
-
-<script>
-    const privacyModal = document.getElementById("privacy-modal");
-    const privacyPolicyLink = document.getElementById("privacy-policy-link");
-    const privacyModalClose = document.getElementById("privacy-modal-close");
-
-    function openPrivacyModal() {
-        privacyModal.classList.add("is-open");
-        privacyModal.setAttribute("aria-hidden", "false");
-
-        document.body.style.overflow = "hidden";
-
-        privacyModalClose.focus();
-    }
-
-    function closePrivacyModal() {
-        privacyModal.classList.remove("is-open");
-        privacyModal.setAttribute("aria-hidden", "true");
-
-        document.body.style.overflow = "";
-        privacyPolicyLink.focus();
-    }
-
-    privacyPolicyLink.addEventListener("click", function (event) {
-        event.preventDefault();
-        openPrivacyModal();
-    });
-
-    privacyModalClose.addEventListener("click", function () {
-        closePrivacyModal();
-    });
-
-    privacyModal.addEventListener("click", function (event) {
-        if (event.target.hasAttribute("data-close-privacy")) {
-            closePrivacyModal();
-        }
-    });
-
-    document.addEventListener("keydown", function (event) {
-        if (
-            event.key === "Escape" &&
-            privacyModal.classList.contains("is-open")
-        ) {
-            closePrivacyModal();
-        }
-    });
-</script>
-
 </body>
 </html>
