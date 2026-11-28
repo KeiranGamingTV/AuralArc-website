@@ -1,0 +1,16 @@
+{
+  "name": "AuralArc",
+  "short_name": "AuralArc",
+  "description": "A privacy-focused Android music player for your own music library.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#0b0d12",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
