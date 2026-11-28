@@ -5,6 +5,8 @@
 */
 
 const AURALARC_LINKS = {
+  googlePlay: "",
+
   releases:
     "https://github.com/KeiranGamingTV/AuralArc/releases/latest",
 
@@ -31,6 +33,29 @@ document
   .forEach(link => {
     link.href = AURALARC_LINKS.releases;
   });
+
+
+/*
+  Google Play buttons only appear when a link is provided.
+*/
+
+document
+  .querySelectorAll('[data-store="google"]')
+  .forEach(link => {
+    if (AURALARC_LINKS.googlePlay) {
+      link.href = AURALARC_LINKS.googlePlay;
+    } else {
+      link.remove();
+    }
+  });
+
+if (AURALARC_LINKS.googlePlay) {
+  document
+    .querySelectorAll(".mobile-app-banner > a")
+    .forEach(link => {
+      link.href = AURALARC_LINKS.googlePlay;
+    });
+}
 
 
 /*
