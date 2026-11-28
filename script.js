@@ -236,3 +236,141 @@ closeMobileBanner?.addEventListener(
     );
   }
 );
+
+/* Privacy policy window. */
+
+const privacyModal =
+    document.getElementById("privacy-modal");
+
+const privacyPolicyLink =
+    document.getElementById("privacy-policy-link");
+
+const privacyModalClose =
+    document.getElementById("privacy-modal-close");
+
+
+function openPrivacyModal() {
+
+    if (!privacyModal) {
+        return;
+    }
+
+    privacyModal.classList.add("is-open");
+
+    privacyModal.setAttribute(
+        "aria-hidden",
+        "false"
+    );
+
+    document.body.style.overflow = "hidden";
+
+    privacyModalClose?.focus();
+}
+
+
+function closePrivacyModal() {
+
+    if (!privacyModal) {
+        return;
+    }
+
+    privacyModal.classList.remove("is-open");
+
+    privacyModal.setAttribute(
+        "aria-hidden",
+        "true"
+    );
+
+    document.body.style.overflow = "";
+
+    privacyPolicyLink?.focus();
+}
+
+
+/* Open the privacy policy. */
+
+privacyPolicyLink?.addEventListener(
+    "click",
+    function (event) {
+
+        event.preventDefault();
+
+        openPrivacyModal();
+
+    }
+);
+
+
+/* Close using the X button. */
+
+document.addEventListener(
+    "click",
+    function (event) {
+
+        const target =
+            event.target.closest(
+                "#privacy-policy-close"
+            );
+
+        if (!target) {
+            return;
+        }
+
+        event.preventDefault();
+        event.stopPropagation();
+
+        closePrivacyModal();
+
+    }
+);
+
+/*
+ * Close when clicking the modal backdrop.
+ *
+ * Checking the modal itself rather than relying only on
+ * data-close-privacy makes this work regardless of where
+ * the attribute is placed inside the modal markup.
+ */
+
+privacyModal?.addEventListener(
+    "click",
+    function (event) {
+
+        if (
+            event.target === privacyModal
+        ) {
+
+            closePrivacyModal();
+
+        }
+
+    }
+);
+
+
+/*
+ * Close with Escape.
+ *
+ * keydown is attached to the document so Escape works
+ * even when focus is currently inside the policy content.
+ */
+
+document.addEventListener(
+    "keydown",
+    function (event) {
+
+        if (
+            event.key === "Escape" &&
+            privacyModal?.classList.contains(
+                "is-open"
+            )
+        ) {
+
+            event.preventDefault();
+
+            closePrivacyModal();
+
+        }
+
+    }
+);
