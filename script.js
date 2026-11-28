@@ -1,0 +1,238 @@
+/*
+  AuralArc website configuration.
+
+  Replace these URLs before publishing.
+*/
+
+const AURALARC_LINKS = {
+  googlePlay:
+    "https://play.google.com/store/apps/details?id=com.keiranhaas.auralarc",
+
+  github:
+    "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/AuralArc",
+
+  /*
+    Optional:
+    Direct URL to an MP4/WebM screen recording.
+
+    Example:
+    demo: "assets/auralarc-demo.mp4"
+  */
+  demo: ""
+};
+
+
+/*
+  Set Google Play links.
+*/
+
+document
+  .querySelectorAll('[data-store="google"]')
+  .forEach(link => {
+    link.href = AURALARC_LINKS.googlePlay;
+  });
+
+
+/*
+  Set GitHub links.
+*/
+
+document
+  .querySelectorAll('[data-store="github"]')
+  .forEach(link => {
+    link.href = AURALARC_LINKS.github;
+  });
+
+
+/*
+  Header appearance while scrolling.
+*/
+
+const header = document.querySelector(".site-header");
+
+window.addEventListener(
+  "scroll",
+  () => {
+    header.classList.toggle(
+      "scrolled",
+      window.scrollY > 10
+    );
+  },
+  {
+    passive: true
+  }
+);
+
+
+/*
+  Mobile navigation.
+*/
+
+const menuButton =
+  document.querySelector(".menu-toggle");
+
+const mobileMenu =
+  document.querySelector(".mobile-menu");
+
+menuButton?.addEventListener(
+  "click",
+  () => {
+    const open =
+      mobileMenu.classList.toggle("open");
+
+    menuButton.setAttribute(
+      "aria-expanded",
+      String(open)
+    );
+
+    mobileMenu.setAttribute(
+      "aria-hidden",
+      String(!open)
+    );
+  }
+);
+
+
+mobileMenu
+  ?.querySelectorAll("a")
+  .forEach(link => {
+    link.addEventListener(
+      "click",
+      () => {
+        mobileMenu.classList.remove("open");
+
+        menuButton?.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+        mobileMenu.setAttribute(
+          "aria-hidden",
+          "true"
+        );
+      }
+    );
+  });
+
+
+/*
+  Scroll reveal animations.
+*/
+
+const observer =
+  new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+
+          observer.unobserve(
+            entry.target
+          );
+        }
+      });
+    },
+    {
+      threshold: 0.12
+    }
+  );
+
+
+document
+  .querySelectorAll(".reveal")
+  .forEach(element => {
+    observer.observe(element);
+  });
+
+
+/*
+  Current year.
+*/
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+
+/*
+  Optional app demo.
+
+  If a demo URL is provided, replace
+  the placeholder with a native video.
+*/
+
+if (AURALARC_LINKS.demo) {
+
+  const demoContent =
+    document.querySelector(".demo-content");
+
+  if (demoContent) {
+
+    demoContent.innerHTML = `
+      <video
+        controls
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        style="
+          width:100%;
+          height:100%;
+          max-height:560px;
+          object-fit:contain;
+          background:#000;
+        "
+      >
+        <source
+          src="${AURALARC_LINKS.demo}"
+          type="video/mp4"
+        >
+
+        Your browser does not support
+        embedded video.
+      </video>
+    `;
+  }
+}
+
+
+/*
+  Mobile app banner.
+*/
+
+const mobileBanner =
+  document.getElementById(
+    "mobileAppBanner"
+  );
+
+const closeMobileBanner =
+  document.getElementById(
+    "closeMobileBanner"
+  );
+
+
+if (
+  sessionStorage.getItem(
+    "auralarcBannerDismissed"
+  ) === "1"
+) {
+  document.body.classList.add(
+    "banner-dismissed"
+  );
+}
+
+
+closeMobileBanner?.addEventListener(
+  "click",
+  () => {
+
+    sessionStorage.setItem(
+      "auralarcBannerDismissed",
+      "1"
+    );
+
+    document.body.classList.add(
+      "banner-dismissed"
+    );
+  }
+);
