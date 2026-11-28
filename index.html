@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="AuralArc is a privacy-focused Android music player built around your music, your library, and your control.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>AuralArc — Your Music. Your Library. Your Control.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    AuralArc is open-source and built with privacy in mind.
+  </div>
+
+  <div class="mobile-app-banner" id="mobileAppBanner" aria-label="AuralArc mobile app">
+    <div class="mobile-banner-icon">A</div>
+    <div class="mobile-banner-copy">
+      <strong>Get AuralArc</strong>
+      <span>Open the Android app</span>
+    </div>
+    <a href="#" data-store="google">Open</a>
+    <button type="button" id="closeMobileBanner" aria-label="Dismiss">×</button>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="AuralArc home">
+        <span class="brand-mark">A</span>
+        <span>AuralArc</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#experience">Experience</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <a class="nav-cta" href="#download">Get AuralArc</a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="#features">Features</a>
+      <a href="#experience">Experience</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a class="button primary" href="#download">Get AuralArc</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            A different kind of music player
+          </div>
+
+          <h1>
+            Your music.<br>
+            <span>Your library. Your control.</span>
+          </h1>
+
+          <p class="hero-text">
+            AuralArc is a modern Android music player designed to give your own music
+            the attention it deserves — with a clean interface, powerful library tools,
+            lyrics, playlists, queue controls, and privacy-focused design.
+          </p>
+
+          <div class="hero-actions" id="download">
+            <a
+              class="store-badge google-badge"
+              href="#"
+              data-store="google"
+              aria-label="Get AuralArc on Google Play"
+            >
+              <span class="store-icon">▶</span>
+
+              <span>
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+
+            <a
+              class="store-badge github-badge"
+              href="#"
+              data-store="github"
+              aria-label="View AuralArc on GitHub"
+            >
+              <span class="store-icon">{ }</span>
+
+              <span>
+                <small>OPEN SOURCE</small>
+                <strong>View on GitHub</strong>
+              </span>
+            </a>
+          </div>
+
+          <p class="platform-note">
+            AuralArc is currently an Android app. An iOS/App Store version is not
+            being advertised until one actually exists.
+          </p>
+
+          <p class="download-note">
+            Android • Open source • No subscription required for the core player
+          </p>
+
+          <div class="hero-proof">
+            <div>
+              <strong>Local-first</strong>
+              <span>Play music you control</span>
+            </div>
+
+            <div>
+              <strong>Privacy-minded</strong>
+              <span>No unnecessary tracking</span>
+            </div>
+
+            <div>
+              <strong>Built for Android</strong>
+              <span>Designed around your phone</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-device reveal delay-one">
+          <div class="device-shadow"></div>
+
+          <div class="phone phone-main">
+            <div class="phone-frame">
+              <div class="phone-screen app-screen home-screen">
+
+                <div class="statusbar">
+                  <span>9:41</span>
+                  <span>● ◔ ▰</span>
+                </div>
+
+                <div class="app-topbar">
+                  <div>
+                    <small>GOOD EVENING</small>
+                    <h3>AuralArc</h3>
+                  </div>
+
+                  <div class="avatar">K</div>
+                </div>
+
+                <div class="mini-search">
+                  ⌕ &nbsp; Search your music
+                </div>
+
+                <div class="section-heading">
+                  <strong>Recently played</strong>
+                  <span>See all</span>
+                </div>
+
+                <div class="album-row">
+                  <div class="album album-one">♫</div>
+                  <div class="album album-two">◉</div>
+                  <div class="album album-three">♪</div>
+                </div>
+
+                <div class="section-heading">
+                  <strong>Made for you</strong>
+                  <span>›</span>
+                </div>
+
+                <div class="pick-card">
+                  <div class="pick-art">A</div>
+
+                  <div>
+                    <small>TODAY'S PICKS</small>
+                    <strong>Your daily rotation</strong>
+                    <span>Based on your listening</span>
+                  </div>
+                </div>
+
+                <div class="bottom-nav">
+                  <span class="active">
+                    ⌂
+                    <small>Home</small>
+                  </span>
+
+                  <span>
+                    ◫
+                    <small>Library</small>
+                  </span>
+
+                  <span>
+                    ☷
+                    <small>Playlists</small>
+                  </span>
+
+                  <span>
+                    ⚙
+                    <small>Settings</small>
+                  </span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card now-playing-card">
+            <div class="tiny-art">♫</div>
+
+            <div>
+              <small>NOW PLAYING</small>
+              <strong>Would You Fall in Love with Me Again</strong>
+            </div>
+
+            <span class="play">▶</span>
+          </div>
+
+          <div class="floating-card hd-card">
+            <span>HD</span>
+
+            <div>
+              <strong>High quality</strong>
+              <small>24-bit audio</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGO STRIP -->
+    <section class="logo-strip">
+      <div class="container logo-strip-inner">
+        <span>MADE FOR MUSIC OWNERS</span>
+        <span>LOCAL LIBRARIES</span>
+        <span>NAVIDROME</span>
+        <span>OPEN SOURCE</span>
+        <span>ANDROID</span>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+
+        <div class="section-intro reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Built around your listening
+          </div>
+
+          <h2>
+            Everything you need.<br>
+            <em>Nothing you don't.</em>
+          </h2>
+
+          <p>
+            AuralArc focuses on the parts of a music player that matter:
+            finding music quickly, controlling playback precisely, and keeping
+            your library yours.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+
+          <article class="feature-card large reveal">
+            <div class="feature-icon">♫</div>
+
+            <div>
+              <span class="feature-number">01</span>
+
+              <h3>Your library, organized your way</h3>
+
+              <p>
+                Browse albums, artists, songs, playlists, and more without
+                fighting the interface. AuralArc is designed for large personal
+                libraries as well as everyday listening.
+              </p>
+
+              <a href="#experience">
+                Explore the experience →
+              </a>
+            </div>
+
+            <div class="feature-visual library-visual">
+              <div class="fake-list">
+
+                <div>
+                  <span class="cover c1"></span>
+                  <b>Albums</b>
+                  <small>Browse your collection</small>
+                </div>
+
+                <div>
+                  <span class="cover c2"></span>
+                  <b>Artists</b>
+                  <small>Find your favorites</small>
+                </div>
+
+                <div>
+                  <span class="cover c3"></span>
+                  <b>Playlists</b>
+                  <small>Your mixes, your rules</small>
+                </div>
+
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">◉</div>
+
+            <span class="feature-number">02</span>
+
+            <h3>Lyrics that stay with the music</h3>
+
+            <p>
+              Support for synchronized lyrics and AuralArc's custom Duet-LRC
+              format keeps lyrics aligned while you listen.
+            </p>
+
+            <div class="lyrics-visual">
+              <span>When the night is over</span>
+              <strong>we'll still be here</strong>
+              <span>singing every word</span>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">↗</div>
+
+            <span class="feature-number">03</span>
+
+            <h3>Queue control without friction</h3>
+
+            <p>
+              Add to queue, play next, jump through your queue, and keep
+              playback exactly where you want it.
+            </p>
+
+            <div class="queue-visual">
+              <div>
+                <span>≡</span>
+                Current song
+                <b>Playing</b>
+              </div>
+
+              <div>
+                <span>≡</span>
+                Next up
+                <b>Up next</b>
+              </div>
+
+              <div>
+                <span>≡</span>
+                More music
+                <b>Queued</b>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card wide reveal">
+            <div class="feature-icon">⌁</div>
+
+            <div class="wide-copy">
+              <span class="feature-number">04</span>
+
+              <h3>
+                Made for people who care about their music
+              </h3>
+
+              <p>
+                From high-resolution indicators and audio controls to Navidrome
+                support and listening statistics, AuralArc is built to make a
+                personal music collection feel like a first-class experience.
+              </p>
+            </div>
+
+            <div class="stat-visual">
+              <div>
+                <strong>24</strong>
+                <small>bit audio</small>
+              </div>
+
+              <div>
+                <strong>∞</strong>
+                <small>your library</small>
+              </div>
+
+              <div>
+                <strong>0</strong>
+                <small>forced subscriptions</small>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section dark-section" id="experience">
+      <div class="container">
+
+        <div class="split-heading reveal">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              The AuralArc experience
+            </div>
+
+            <h2>
+              See the player.<br>
+              <em>Feel the difference.</em>
+            </h2>
+          </div>
+
+          <p>
+            Use this section for a short screen recording or real app
+            screenshots. The layout is intentionally lightweight so the page
+            stays fast on mobile.
+          </p>
+        </div>
+
+        <div class="demo-wrap reveal">
+          <div class="demo-window">
+
+            <div class="demo-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+              <b>AuralArc • App preview</b>
+            </div>
+
+            <div class="demo-content">
+              <div class="demo-placeholder">
+                <div class="demo-play">▶</div>
+
+                <strong>App demo</strong>
+
+                <span>
+                  Replace this panel with a short MP4/WebM screen recording
+                  or animated GIF.
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="screens-row">
+
+          <div class="screen-card reveal">
+            <div class="mini-phone">
+              <div class="mini-screen library-screen">
+
+                <div class="statusbar">9:41</div>
+
+                <h4>Your Library</h4>
+
+                <div class="mini-tabs">
+                  Albums&nbsp;&nbsp; Artists&nbsp;&nbsp; Songs
+                </div>
+
+                <div class="mini-albums">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+
+                <b>Recently Added</b>
+
+                <div class="mini-lines"></div>
+
+              </div>
+            </div>
+
+            <h3>Library</h3>
+            <p>Find the music you own.</p>
+          </div>
+
+          <div class="screen-card reveal delay-one">
+            <div class="mini-phone">
+              <div class="mini-screen player-screen">
+
+                <div class="statusbar">9:41</div>
+
+                <div class="player-art">♫</div>
+
+                <small>NOW PLAYING</small>
+
+                <h4>
+                  Would You Fall in Love with Me Again
+                </h4>
+
+                <span class="artist">
+                  AuralArc Demo Artist
+                </span>
+
+                <div class="progress"></div>
+
+                <div class="controls">
+                  ↶ &nbsp; ◀ &nbsp;
+                  <b>▶</b>
+                  &nbsp; ▶ &nbsp; ↷
+                </div>
+
+              </div>
+            </div>
+
+            <h3>Now Playing</h3>
+            <p>Controls where you expect them.</p>
+          </div>
+
+          <div class="screen-card reveal delay-two">
+            <div class="mini-phone">
+              <div class="mini-screen lyrics-screen">
+
+                <div class="statusbar">9:41</div>
+
+                <small>LYRICS</small>
+
+                <span>Somewhere beyond the silence</span>
+
+                <strong>the melody keeps going</strong>
+
+                <span>and every line comes back</span>
+
+                <b>right where it belongs.</b>
+
+              </div>
+            </div>
+
+            <h3>Lyrics</h3>
+            <p>Stay in sync with the song.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="section privacy-section" id="privacy">
+      <div class="container privacy-grid">
+
+        <div class="privacy-art reveal">
+          <div class="shield">✓</div>
+
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+
+          <span class="privacy-chip chip-a">
+            YOUR LIBRARY
+          </span>
+
+          <span class="privacy-chip chip-b">
+            YOUR DATA
+          </span>
+
+          <span class="privacy-chip chip-c">
+            YOUR CONTROL
+          </span>
+        </div>
+
+        <div class="privacy-copy reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Privacy by intention
+          </div>
+
+          <h2>
+            Your music shouldn't require a surveillance business model.
+          </h2>
+
+          <p>
+            AuralArc was created with a simple idea: a music player should be
+            useful without making your listening habits the product.
+          </p>
+
+          <div class="privacy-list">
+
+            <div>
+              <span>✓</span>
+
+              <div>
+                <strong>Open-source project</strong>
+
+                <p>
+                  Inspect the code and understand what the app does.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <span>✓</span>
+
+              <div>
+                <strong>Local music support</strong>
+
+                <p>
+                  Play music from libraries you control rather than depending
+                  on a streaming catalog.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <span>✓</span>
+
+              <div>
+                <strong>Clearer user control</strong>
+
+                <p>
+                  Playback, playlists, queue, and library tools stay in your hands.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <a class="text-link" href="#faq">
+            Read the privacy FAQ →
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="section testimonial-section">
+      <div class="container">
+
+        <div class="section-intro centered reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Community
+          </div>
+
+          <h2>Built in the open.</h2>
+
+          <p>
+            Replace these placeholders with verified Play Store reviews,
+            GitHub stars, community quotes, or press coverage once those
+            sources are available.
+          </p>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+          <blockquote class="quote-card reveal">
+            <span class="quote-mark">“</span>
+
+            <p>
+              Your first verified community quote can go here. Keep it short,
+              specific, and attributed.
+            </p>
+
+            <footer>
+              <strong>Community member</strong>
+              <span>Verified review</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card featured reveal delay-one">
+            <span class="quote-mark">“</span>
+
+            <p>
+              AuralArc is built for people who still care about owning and
+              organizing their music.
+            </p>
+
+            <footer>
+              <strong>AuralArc project</strong>
+              <span>Project mission</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal delay-two">
+            <span class="quote-mark">“</span>
+
+            <p>
+              Add a press mention, creator review, or verified user feedback
+              here as the project grows.
+            </p>
+
+            <footer>
+              <strong>Coming soon</strong>
+              <span>Press / review</span>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-grid">
+
+        <div class="section-intro reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Questions, answered
+          </div>
+
+          <h2>
+            Frequently asked<br>
+            <em>questions.</em>
+          </h2>
+
+          <p>
+            Can't find what you're looking for? Open an issue or discussion
+            in the project repository.
+          </p>
+
+          <a class="button secondary" href="#" data-store="github">
+            Visit GitHub
+          </a>
+
+        </div>
+
+        <div class="faq-list reveal">
+
+          <details open>
+            <summary>How much does AuralArc cost?</summary>
+
+            <p>
+              The core app is intended to be free to use. If distribution or
+              optional services change in the future, pricing will be clearly
+              documented before anything is charged.
+            </p>
+          </details>
+
+          <details>
+            <summary>What devices does AuralArc support?</summary>
+
+            <p>
+              AuralArc is an Android app. The exact supported Android versions
+              and device requirements should be listed here when the current
+              release is published.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I use my own music files?</summary>
+
+            <p>
+              Yes. AuralArc is designed around personal music libraries. It can
+              also connect to compatible self-hosted music services such as
+              Navidrome when configured.
+            </p>
+          </details>
+
+          <details>
+            <summary>Does AuralArc collect my listening history?</summary>
+
+            <p>
+              AuralArc is designed with privacy in mind. Replace this answer
+              with the final privacy policy's exact data-collection statement
+              before launch.
+            </p>
+          </details>
+
+          <details>
+            <summary>Is AuralArc open source?</summary>
+
+            <p>
+              Yes. The project is intended to be developed openly so users can
+              inspect the code and follow its development.
+            </p>
+          </details>
+
+          <details>
+            <summary>Where can I report a bug?</summary>
+
+            <p>
+              Use the project's GitHub Issues page for bug reports, feature
+              requests, and technical discussion.
+            </p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="cta-glow"></div>
+
+      <div class="container final-cta-inner reveal">
+
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          Ready when you are
+        </div>
+
+        <h2>
+          Put your music<br>
+          <em>back in your hands.</em>
+        </h2>
+
+        <p>
+          Download AuralArc, explore the source, and build your library your way.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="store-badge google-badge" href="#" data-store="google">
+            <span class="store-icon">▶</span>
+
+            <span>
+              <small>GET IT ON</small>
+              <strong>Google Play</strong>
+            </span>
+          </a>
+
+          <a class="store-badge github-badge" href="#" data-store="github">
+            <span class="store-icon">{ }</span>
+
+            <span>
+              <small>OPEN SOURCE</small>
+              <strong>View on GitHub</strong>
+            </span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div>
+        <a class="brand" href="#top">
+          <span class="brand-mark">A</span>
+          <span>AuralArc</span>
+        </a>
+
+        <p>
+          A modern Android music player for people who own their music.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#experience">Experience</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a href="#" data-store="github">GitHub</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>© <span id="year"></span> AuralArc</span>
+        <span>Built for Android</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
