@@ -49,6 +49,105 @@ button {
   font: inherit;
 }
 
+/* LARGER GLOBAL TYPOGRAPHY */
+
+html {
+    font-size: 17px;
+}
+
+body {
+    font-size: 17px;
+}
+
+.nav-links {
+    font-size: 15px;
+}
+
+.nav-cta,
+.button {
+    font-size: 14px;
+}
+
+.brand {
+    font-size: 18px;
+}
+
+.announcement {
+    font-size: 13px;
+}
+
+.eyebrow {
+    font-size: 14px;
+}
+
+.hero-text {
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.platform-note,
+.download-note {
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.hero-proof strong {
+    font-size: 15px;
+}
+
+.hero-proof span {
+    font-size: 13px;
+}
+
+.section-intro p,
+.split-heading > p,
+.privacy-copy > p,
+.final-cta p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.feature-card p,
+.feature-card li {
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.feature-card small {
+    font-size: 13px;
+}
+
+.testimonial-card p {
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+summary {
+    font-size: 17px;
+}
+
+details p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    font-size: 14px;
+}
+
+.site-footer p {
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.footer-meta {
+    font-size: 12px;
+}
+
+.logo-strip-inner span {
+    font-size: 10px;
+}
+
 /* ================================
    LARGER SITE TYPOGRAPHY
    ================================ */
@@ -78,8 +177,8 @@ body {
 }
 
 .hero-text {
-    font-size: 17px;
-    line-height: 1.75;
+    font-size: 16px;
+    line-height: 1.7;
 }
 
 .download-note,
@@ -1095,93 +1194,195 @@ details p {
   max-width:390px;
 }
 
+/* DEMO */
+
 .demo-wrap {
-  margin-top:60px;
+    margin-top: 60px;
 }
 
 .demo-window {
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:20px;
-  overflow:hidden;
-  background:#080a0e;
-  box-shadow:var(--shadow);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 20px;
+    overflow: hidden;
+    background: #080a0e;
+    box-shadow: var(--shadow);
 }
 
 .demo-bar {
-  height:42px;
-  display:flex;
-  align-items:center;
-  gap:6px;
-  padding:0 15px;
-  border-bottom:1px solid var(--line);
+    height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 16px;
+    border-bottom: 1px solid var(--line);
 }
 
 .demo-bar > span {
-  width:7px;
-  height:7px;
-  border-radius:50%;
-  background:#3b414d;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #3b414d;
 }
 
 .demo-bar b {
-  margin-left:12px;
-  color:#656e7d;
-  font-size:9px;
-  font-weight:500;
+    margin-left: 12px;
+    color: #737d8d;
+    font-size: 11px;
+    font-weight: 500;
 }
 
 .demo-content {
-  min-height:430px;
-  display:grid;
-  place-items:center;
-  background:
-    radial-gradient(
-      circle at center,
-      #171b29,
-      #080a0e 65%
-    );
+    min-height: 590px;
+    padding: 55px 35px 45px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    justify-items: center;
+    gap: 30px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #171b29,
+            #080a0e 72%
+        );
 }
 
-.demo-placeholder {
-  max-width:360px;
-  text-align:center;
-  display:grid;
-  gap:8px;
-  justify-items:center;
+.demo-panel {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
-.demo-play {
-  width:66px;
-  height:66px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:#e9e9ee;
-  color:#101219;
-  box-shadow:0 10px 40px rgba(0,0,0,.35);
+.demo-phone {
+    width: min(100%, 225px);
+    aspect-ratio: 0.515;
+    padding: 6px;
+
+    border-radius: 32px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #303641,
+            #171b22
+        );
+
+    box-shadow:
+        0 25px 55px rgba(0,0,0,.42),
+        inset 0 1px 0 rgba(255,255,255,.08);
+
+    position: relative;
 }
 
-.demo-placeholder strong {
-  font-size:15px;
+.demo-phone::before {
+    content: "";
+    position: absolute;
+
+    top: 11px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 58px;
+    height: 17px;
+
+    border-radius: 20px;
+
+    background: #080a0e;
+
+    z-index: 3;
 }
 
-.demo-placeholder span {
-  color:#727c8d;
-  font-size:11px;
-  line-height:1.6;
+.demo-phone-screen {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius: 27px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #171c29,
+            #0d1017 75%
+        );
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.screens-row {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-  margin-top:60px;
+.demo-phone-screen video,
+.demo-phone-screen img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
 }
 
-.screen-card {
-  text-align:center;
+.demo-media-placeholder {
+    width: 100%;
+    height: 100%;
+
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
 }
 
+.demo-media-placeholder i {
+    font-size: 42px;
+    color: #d9dce5;
+    margin-bottom: 16px;
+}
+
+.demo-media-placeholder strong {
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.demo-media-placeholder span {
+    margin-top: 9px;
+    max-width: 155px;
+
+    color: #747e90;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.demo-panel-label {
+    margin-top: 22px;
+}
+
+.demo-panel-label h3 {
+    margin: 0;
+
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.demo-panel-label p {
+    margin: 7px 0 0;
+
+    color: #7b8596;
+
+    font-size: 14px;
+    line-height: 1.55;
+}
 .mini-phone {
   width:190px;
   height:365px;
@@ -1725,6 +1926,22 @@ details p {
 
 @media (max-width: 900px) {
 
+.demo-content {
+    grid-template-columns: repeat(3, minmax(170px, 1fr));
+    overflow-x: auto;
+    justify-content: start;
+    justify-items: center;
+    padding: 45px 25px 40px;
+}
+
+.demo-panel {
+    min-width: 170px;
+}
+
+.demo-phone {
+    width: 180px;
+}
+
   .nav-links,
   .nav-cta {
     display:none;
@@ -1842,6 +2059,33 @@ details p {
 /* PHONE */
 
 @media (max-width: 600px) {
+
+.demo-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding: 40px 20px 45px;
+    overflow-x: visible;
+}
+
+.demo-panel {
+    min-width: 0;
+}
+
+.demo-phone {
+    width: min(100%, 245px);
+}
+
+.demo-panel-label {
+    margin-top: 18px;
+}
+
+.demo-panel-label h3 {
+    font-size: 19px;
+}
+
+.demo-panel-label p {
+    font-size: 14px;
+}
 
   .container {
     width:min(calc(100% - 28px),var(--max));
