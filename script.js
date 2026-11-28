@@ -9,7 +9,7 @@ const AURALARC_LINKS = {
     "https://play.google.com/store/apps/details?id=com.keiranhaas.auralarc",
 
   github:
-    "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/AuralArc",
+    "https://github.com/KeiranGamingTV/AuralArc",
 
   /*
     Optional:
@@ -309,7 +309,7 @@ document.addEventListener(
 
         const target =
             event.target.closest(
-                "#privacy-policy-close"
+                "#privacy-modal-close"
             );
 
         if (!target) {
@@ -337,7 +337,7 @@ privacyModal?.addEventListener(
     function (event) {
 
         if (
-            event.target === privacyModal
+            event.target.closest("[data-close-privacy]")
         ) {
 
             closePrivacyModal();
