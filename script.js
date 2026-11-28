@@ -5,8 +5,8 @@
 */
 
 const AURALARC_LINKS = {
-  googlePlay:
-    "https://play.google.com/store/apps/details?id=com.keiranhaas.auralarc",
+  releases:
+    "https://github.com/KeiranGamingTV/AuralArc/releases/latest",",
 
   github:
     "https://github.com/KeiranGamingTV/AuralArc",
@@ -23,13 +23,13 @@ const AURALARC_LINKS = {
 
 
 /*
-  Set Google Play links.
+  Set download links.
 */
 
 document
-  .querySelectorAll('[data-store="google"]')
+  .querySelectorAll('[data-store="releases"]')
   .forEach(link => {
-    link.href = AURALARC_LINKS.googlePlay;
+    link.href = AURALARC_LINKS.releases;
   });
 
 
