@@ -6,7 +6,7 @@
 
 const AURALARC_LINKS = {
   releases:
-    "https://github.com/KeiranGamingTV/AuralArc/releases/latest",",
+    "https://github.com/KeiranGamingTV/AuralArc/releases/latest",
 
   github:
     "https://github.com/KeiranGamingTV/AuralArc",
