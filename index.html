@@ -609,9 +609,10 @@
 
           </div>
 
-          <a class="text-link" href="#faq">
-            Read the privacy FAQ →
-          </a>
+          <div class="privacy-links">
+    <a href="#" id="privacy-policy-link">Read the Privacy Policy</a>
+    <a href="#faq">Read the FAQ</a>
+</div>
 
         </div>
       </div>
@@ -855,5 +856,51 @@
   </footer>
 
   <script src="script.js"></script>
+
+<!-- Privacy Policy Modal -->
+<div
+    class="privacy-modal"
+    id="privacy-modal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="privacy-modal-title"
+>
+    <div class="privacy-modal-backdrop" data-close-privacy></div>
+
+    <div class="privacy-modal-window">
+        <div class="privacy-modal-header">
+            <div>
+                <span class="eyebrow">AuralArc</span>
+                <h2 id="privacy-modal-title">Privacy Policy</h2>
+            </div>
+
+            <button
+                class="privacy-modal-close"
+                id="privacy-modal-close"
+                type="button"
+                aria-label="Close Privacy Policy"
+            >
+                ×
+            </button>
+        </div>
+
+        <div class="privacy-modal-content">
+
+            <!--
+                PASTE YOUR PRIVACY POLICY HERE.
+
+                Replace everything inside this section with
+                the privacy policy you want displayed.
+            -->
+
+            <p>
+                Paste your Privacy Policy here.
+            </p>
+
+        </div>
+    </div>
+</div>
+
 </body>
 </html>
