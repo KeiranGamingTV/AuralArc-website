@@ -115,6 +115,7 @@ button {
   display: block;
   flex: none;
   object-fit: contain;
+  border-radius: 9px;
 }
 
 .nav-links {
