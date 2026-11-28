@@ -37,6 +37,7 @@ body {
     sans-serif;
   line-height: 1.6;
   overflow-x: hidden;
+  font-size: 16px;
 }
 
 a {
@@ -46,6 +47,109 @@ a {
 
 button {
   font: inherit;
+}
+
+/* ================================
+   LARGER SITE TYPOGRAPHY
+   ================================ */
+
+body {
+    font-size: 16px;
+}
+
+.nav-links a {
+    font-size: 15px;
+}
+
+.nav-cta {
+    font-size: 14px;
+}
+
+.brand {
+    font-size: 17px;
+}
+
+.announcement {
+    font-size: 12px;
+}
+
+.eyebrow {
+    font-size: 13px;
+}
+
+.hero-text {
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.download-note,
+.platform-note {
+    font-size: 13px;
+}
+
+.hero-proof strong {
+    font-size: 14px;
+}
+
+.hero-proof span {
+    font-size: 12px;
+}
+
+.section-intro p,
+.split-heading > p,
+.privacy-copy > p,
+.final-cta p {
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.feature-card p,
+.feature-card li {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.feature-card small {
+    font-size: 12px;
+}
+
+.stat-visual strong {
+    font-size: 25px;
+}
+
+.stat-visual span {
+    font-size: 12px;
+}
+
+.testimonial-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.testimonial-card small {
+    font-size: 12px;
+}
+
+summary {
+    font-size: 16px;
+}
+
+details p {
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.footer-links {
+    font-size: 13px;
+}
+
+.site-footer p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer-meta {
+    font-size: 11px;
 }
 
 .container {
@@ -105,24 +209,17 @@ button {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   font-weight: 750;
   letter-spacing: -.02em;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: linear-gradient(
-    135deg,
-    var(--accent),
-    var(--cyan)
-  );
-  color: #090b10;
-  font-weight: 900;
+.brand-logo {
+    width: 34px;
+    height: 34px;
+    display: block;
+    flex: none;
+    object-fit: contain;
 }
 
 .nav-links {
@@ -366,6 +463,38 @@ button {
 .hero-proof span {
   font-size: 11px;
   color: var(--muted-2);
+}
+
+/* REAL HERO PHONE IMAGE */
+
+.hero-device {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 680px;
+}
+
+.hero-device-image {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 520px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-device-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 720px;
+    object-fit: contain;
+    filter: drop-shadow(0 35px 55px rgba(0, 0, 0, .45));
+}
+
+.hero-device .phone {
+    display: none;
 }
 
 /* PHONE */
@@ -1743,6 +1872,19 @@ details p {
   .hero-device {
     min-height:570px;
   }
+
+.hero-device {
+    min-height: auto;
+    margin-top: 25px;
+}
+
+.hero-device-image {
+    width: min(100%, 390px);
+}
+
+.hero-device-image img {
+    max-height: 620px;
+}
 
   .phone {
     width:270px;
